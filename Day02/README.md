@@ -16,7 +16,7 @@
 Created a Tip Calculator that calculates how much each person should pay when splitting a restaurant bill, including the selected tip percentage.
 
 ## Project Demonstration
-![day02](Billcalculator.gif)
+![day02](bill-calculator.gif)
 
 ## Source Code
 [View Python Code](main.py)
