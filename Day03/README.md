@@ -21,4 +21,4 @@ A text-based adventure game where the player makes decisions at different stages
 ![View Demo](Treasure-hunt.gif)
 
 ## Source Code
-![source](main.py)
+![View python code](main.py)
