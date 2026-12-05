@@ -18,7 +18,7 @@ A text-based adventure game where the player makes decisions at different stages
 4. Make the correct choices to find the treasure!
 
 ## Treasure Hunt
-![View Demo](Treasure-hunt.gif)
+[View Demo](Treasure-hunt.gif)
 
 ## Source Code
 ![View python code](main.py)
