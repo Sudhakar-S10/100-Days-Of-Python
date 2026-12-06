@@ -1,7 +1,9 @@
+# pyright: reportUndefinedVariable=false
 def turn_right():
     turn_left()
     turn_left()
     turn_left()
+
 while front_is_clear():
     move()
 turn_left()
